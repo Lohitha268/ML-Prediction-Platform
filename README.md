@@ -1,3 +1,7 @@
+Maintained by Sadhu Lohitha
+
+Based on roohan-514/fastapi-react-ml-starter (MIT License)
+
 # FastAPI + React + ML Starter
 
 > Production-ready full-stack ML starter template with FastAPI, React, Docker, and MLflow.

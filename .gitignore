@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+backend/app/ml/model.pkl
+frontend/node_modules/
+frontend/dist/
